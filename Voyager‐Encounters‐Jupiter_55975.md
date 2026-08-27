@@ -1,5 +1,12 @@
 [Welcome to the Voyager-Encounters-Jupiter_55975 wiki!](https://github.com/barionleg/Voyager-Encounters-Jupiter_55975/wiki/Home/)
 
+# Understandning what "Jupiter" are!
+
+
+https://barionleg.github.io/Voyager-Encounters-Jupiter_55975/55975-h/55975-h.htm
+
+<img width="439" height="532" alt="image" src="https://github.com/user-attachments/assets/61d04142-a7ff-4456-99b1-b5bdc220b7c1" />
+
 
 
 =====================
