@@ -1,9 +1,27 @@
 [Welcome to the voyager-fds-emulator wiki!](https://github.com/uoxyc/voyager-fds-emulator/wiki/Home/)
 
 
-
+https://uoxyc.github.io/voyager-fds-emulator/index.html
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2ef07402-1eee-4d30-b3b4-373e816ab67e" />
+
+[https://uoxyc.github.io/voyager-fds-emulator/MS 87-08 B37 FF42.pdf](https://uoxyc.github.io/voyager-fds-emulator/MS%2087-08%20B37%20FF42.pdf)
+
+<img width="603" height="494" alt="image" src="https://github.com/user-attachments/assets/e382ac99-8f1b-4b7c-91cc-85dd458693c2" />
+
+
+[https://uoxyc.github.io/voyager-fds-emulator/MS 87-08 B37 FF41.pdf](https://uoxyc.github.io/voyager-fds-emulator/MS%2087-08%20B37%20FF41.pdf)
+
+<img width="503" height="454" alt="image" src="https://github.com/user-attachments/assets/16e7666f-38f6-4620-9ab7-e2afd65ec498" />
+
+
+[https://uoxyc.github.io/voyager-fds-emulator/MS 87-08 B37 FF43 (1).pdf](https://uoxyc.github.io/voyager-fds-emulator/MS%2087-08%20B37%20FF43%20(1).pdf)
+
+<img width="529" height="494" alt="image" src="https://github.com/user-attachments/assets/4e525caa-c0d3-4951-897c-84e2b4181a26" />
+
+
+___
+___
 
 
 # Voyager FDS Emulator
